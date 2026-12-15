@@ -1052,6 +1052,10 @@ h1.titre-site{
     color:#C23a2b;
 }
 
+.titre-lecteurs {
+    color: #795008;
+}
+
 .titre-svt{
     color:#2E7D32;
 }
@@ -1096,6 +1100,11 @@ h1.titre-site{
 .maths .pdf:hover{
     color:#C62828;
     
+}
+
+/* Lecteurs débutants */
+.lecteurs .pdf:hover {
+    color: #795008;
 }
 
 /* Histoire-Géo */
